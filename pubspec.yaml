@@ -1,0 +1,22 @@
+name: omnikit_ecommerce_app
+description: "A full-featured Flutter shopping experience with cart, checkout, tracking, wallet, and delivery maps."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/ecommerce/
